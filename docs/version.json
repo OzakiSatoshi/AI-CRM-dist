@@ -1,11 +1,11 @@
 {
-  "version": "2.3.1",
-  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.1/AI-CRM-Setup-v2.3.1.exe",
+  "version": "2.3.2",
+  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.2/AI-CRM-Setup-v2.3.2.exe",
   "releasesUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/latest",
-  "releaseNotes": "お客様一覧のタグを大分類で整理し、探しやすくしました。",
+  "releaseNotes": "お客様詳細に「紹介候補」タブを追加しました。つながりたい人の大分類と業種・趣味が合う方を、理由つきで並べます。名刺を読み取るとき、複数の事業が書かれた名刺では業種ごとに大分類が付くようになりました。",
   "downloads": {
-    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.1/AI-CRM-Setup-v2.3.1.exe" },
-    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.1/Enishi-v2.3.1-mac-arm64.dmg" },
-    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.1/Enishi-v2.3.1-mac-x64.dmg" }
+    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.2/AI-CRM-Setup-v2.3.2.exe" },
+    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.2/Enishi-v2.3.2-mac-arm64.dmg" },
+    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.2/Enishi-v2.3.2-mac-x64.dmg" }
   }
 }
