@@ -1,11 +1,11 @@
 {
-  "version": "2.3.3",
-  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.3/AI-CRM-Setup-v2.3.3.exe",
+  "version": "2.3.4",
+  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.4/AI-CRM-Setup-v2.3.4.exe",
   "releasesUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/latest",
-  "releaseNotes": "参加者名簿のPDFを1ページずつ読み取るようにし、文字データの壊れたPDFや何ページもある名簿も取り込めるようにしました。",
+  "releaseNotes": "紹介候補を、一致したポイント（業種・趣味・地域・イベント・お互い）の多い方から並べるようにしました。",
   "downloads": {
-    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.3/AI-CRM-Setup-v2.3.3.exe" },
-    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.3/Enishi-v2.3.3-mac-arm64.dmg" },
-    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.3/Enishi-v2.3.3-mac-x64.dmg" }
+    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.4/AI-CRM-Setup-v2.3.4.exe" },
+    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.4/Enishi-v2.3.4-mac-arm64.dmg" },
+    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.4/Enishi-v2.3.4-mac-x64.dmg" }
   }
 }
