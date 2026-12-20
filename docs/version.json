@@ -1,11 +1,11 @@
 {
-  "version": "2.3.6",
-  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.6/AI-CRM-Setup-v2.3.6.exe",
+  "version": "2.3.7",
+  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/AI-CRM-Setup-v2.3.7.exe",
   "releasesUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/latest",
-  "releaseNotes": "紹介候補と「紹介のおすすめ」を見やすくしました。「つながりたい人」と業種・趣味の言葉が合う方だけを出し、どの言葉が合ったかを表示します。お互いに探している方、同じイベント・同じ地域の方が上に並びます。",
+  "releaseNotes": "紹介候補の見出しを、お客様のお名前で表示するようにしました。同じイベントに出た方は、すでにお知り合いのことが多いため、紹介候補と「紹介のおすすめ」に初めは出さないようにしました（チェックを入れると表示できます）。",
   "downloads": {
-    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.6/AI-CRM-Setup-v2.3.6.exe" },
-    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.6/Enishi-v2.3.6-mac-arm64.dmg" },
-    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.6/Enishi-v2.3.6-mac-x64.dmg" }
+    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/AI-CRM-Setup-v2.3.7.exe" },
+    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/Enishi-v2.3.7-mac-arm64.dmg" },
+    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/Enishi-v2.3.7-mac-x64.dmg" }
   }
 }
