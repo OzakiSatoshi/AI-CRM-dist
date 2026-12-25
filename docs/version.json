@@ -1,11 +1,11 @@
 {
-  "version": "2.3.7",
-  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/AI-CRM-Setup-v2.3.7.exe",
+  "version": "2.3.8",
+  "downloadUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.8/AI-CRM-Setup-v2.3.8.exe",
   "releasesUrl": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/latest",
-  "releaseNotes": "紹介候補の見出しを、お客様のお名前で表示するようにしました。同じイベントに出た方は、すでにお知り合いのことが多いため、紹介候補と「紹介のおすすめ」に初めは出さないようにしました（チェックを入れると表示できます）。",
+  "releaseNotes": "「複数のパソコンで使う」で、閉じる直前の入力が消えることがある問題と、「バックアップから復元」をしても元に戻らないことがある問題を直しました。お客様の詳細画面の SNS と、登録済みのイベントの直しが保存されない問題と、お客様をまとめたときに配信停止が外れる問題も直しました。データを共有しているパソコンは、すべて更新してください。",
   "downloads": {
-    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/AI-CRM-Setup-v2.3.7.exe" },
-    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/Enishi-v2.3.7-mac-arm64.dmg" },
-    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.7/Enishi-v2.3.7-mac-x64.dmg" }
+    "win": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.8/AI-CRM-Setup-v2.3.8.exe" },
+    "mac-arm64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.8/Enishi-v2.3.8-mac-arm64.dmg" },
+    "mac-x64": { "url": "https://github.com/OzakiSatoshi/AI-CRM-dist/releases/download/v2.3.8/Enishi-v2.3.8-mac-x64.dmg" }
   }
 }
